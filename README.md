@@ -1,17 +1,40 @@
-# my_app
+# WatchMe – Smart Safety Alert System
 
-A new Flutter project.
+## 📌 Overview
+WatchMe is a smart mobile safety application developed using Flutter for real-time emergency assistance and accident detection.
 
-## Getting Started
+The application detects dangerous situations using accelerometer sensor data and G-force analysis, then automatically sends emergency SMS alerts with live GPS location to saved contacts.
 
-This project is a starting point for a Flutter application.
+---
 
-A few resources to get you started if this is your first Flutter project:
+## 🚀 Features
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+- Real-time danger detection
+- G-force based accident analysis
+- GPS live location tracking
+- Emergency SMS alerts
+- Responsive Flutter UI
+- Local data storage using SharedPreferences
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+---
+
+## 🛠 Technologies Used
+
+- Flutter
+- Dart
+- GPS
+- SMS API
+- Sensors
+- SharedPreferences
+
+---
+
+## 📱 Screenshots
+
+(Add your app screenshots here)
+
+---
+
+## 👨‍💻 Developed By
+
+Sathwika
