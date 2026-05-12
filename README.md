@@ -29,12 +29,6 @@ The application detects dangerous situations using accelerometer sensor data and
 
 ---
 
-## 📱 Screenshots
-
-(Add your app screenshots here)
-
----
-
 ## 👨‍💻 Developed By
 
 Sathwika
