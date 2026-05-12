@@ -29,6 +29,31 @@ The application detects dangerous situations using accelerometer sensor data and
 
 ---
 
+## 📱 Screenshots
+
+### Login Page
+![Login Page](screenshots/Login%20page.jpg)
+
+### Home Screen
+![Home Screen](screenshots/home%20screen.jpg)
+
+### Detection Screen
+![Detection](screenshots/detection.jpg)
+
+### Alert Notification
+![Alert Notification](screenshots/alert%20notification.jpg)
+
+### Alert Message
+![Alert Message](screenshots/alert%20message.jpg)
+
+### Contacts Saved
+![Contacts Saved](screenshots/contacts%20saved.jpg)
+
+### Location Tracking
+![Location](screenshots/location.jpg)
+
+---
+
 ## 👨‍💻 Developed By
 
 Sathwika
