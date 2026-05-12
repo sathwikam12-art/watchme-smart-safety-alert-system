@@ -1,0 +1,32 @@
+name: my_app
+description: "WatchMe - Smart Safety Alert System"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Core Dependencies
+  sensors_plus: ^4.0.2
+  shared_preferences: ^2.2.2
+  geolocator: ^10.1.0
+  flutter_foreground_task: ^6.5.0
+  permission_handler: ^11.4.0
+  url_launcher: ^6.2.6
+  intl: ^0.19.0
+  flutter_spinkit: ^5.2.0
+
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
